@@ -1,0 +1,5 @@
+name: SpookyBlade
+version: 1.0.0
+main: com.lordsbohol.spookyblade.SpookyBladePlugin
+api-version: '1.21'
+description: Replaces enemy player helmets with a carved pumpkin for 5 seconds (20s cooldown).
